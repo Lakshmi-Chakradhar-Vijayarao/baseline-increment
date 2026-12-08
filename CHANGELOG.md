@@ -2,7 +2,7 @@
 
 Newest first. Each release's calibration evidence is in [CALIBRATION.md](CALIBRATION.md).
 
-- **Unreleased:**
+- **v0.14.0:**
   - **New: `baseline-increment judge`.** A thin wrapper for judge validation. It takes the labelled set used to align an LLM judge and reports judge-human agreement and Cohen's kappa, the AUROC of the baselines alone, and the judge's held-out gain with the validated interval and verdict. `--response` adds the response length as a baseline. The statistics are unchanged; the conditional-information test is not run in this mode.
   - **Registered:** `PREREG_R1b.md` (a refit-aware interval, after R1's D4 failure) and `PREREG_PV1.md` (a product-validation study: problem interviews and concierge audits).
 - **v0.13.0** (research release; changes the primary output and the CI gate):

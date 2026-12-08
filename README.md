@@ -19,7 +19,7 @@ pip install baseline-increment            # Python 3.10+
 pip install "baseline-increment[parquet]" # adds Parquet input
 ```
 
-If PyPI serves an older version than the newest [release](https://github.com/Lakshmi-Chakradhar-Vijayarao/baseline-increment/releases), install the tag instead: `pip install "git+https://github.com/Lakshmi-Chakradhar-Vijayarao/baseline-increment@v0.13.0"`. The [CHANGELOG](CHANGELOG.md) says which version each feature needs.
+If PyPI serves an older version than the newest [release](https://github.com/Lakshmi-Chakradhar-Vijayarao/baseline-increment/releases), install the tag instead: `pip install "git+https://github.com/Lakshmi-Chakradhar-Vijayarao/baseline-increment@v0.14.0"`. The [CHANGELOG](CHANGELOG.md) says which version each feature needs.
 
 ## Quickstart
 
@@ -42,7 +42,7 @@ baseline-increment items.csv --score score --label wrong --group group --rank-wi
 
 ### Does my LLM judge add anything beyond cheap signals?
 
-Run it on the set you already labelled to align the judge. (`judge` is newer than 0.13.0 on PyPI. Until the next release, install it from the main branch: `pip install "git+https://github.com/Lakshmi-Chakradhar-Vijayarao/baseline-increment"`.)
+Run it on the set you already labelled to align the judge.
 
 ```bash
 baseline-increment judge alignment.csv --judge judge_score --label human_label \

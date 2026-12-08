@@ -25,7 +25,9 @@ jobs:
       - name: Unit tests
         run: pytest tests -q
       - name: CLI smoke test
-        run: baseline-increment --help
+        run: |
+          baseline-increment --help
+          baseline-increment judge --help
 
   oldest-python:
     # requirements-lock.txt needs Python >= 3.11; 3.10 is tested with the newest compatible releases
